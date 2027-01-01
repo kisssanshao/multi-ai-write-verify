@@ -1,0 +1,9 @@
+- TEAM {"id":"bridge","eid":"demo-1","event":"交件","at":"2001-01-01T10:01:00+08:00","src":"虚构练习钟","ref":"notes.md#L3","flow":"完整","writer":"写方甲","reviewer":"验方乙","round":1,"v":"card-a"}
+- TEAM {"id":"bridge","eid":"demo-2","event":"派验","at":"2001-01-01T10:02:00+08:00","src":"虚构练习钟","ref":"notes.md#L4","reviewer":"验方乙","round":1,"v":"card-a"}
+- TEAM {"id":"bridge","eid":"demo-3","event":"验回","at":"2001-01-01T10:04:00+08:00","src":"虚构练习钟","ref":"notes.md#L5","reviewer":"验方乙","round":1,"v":"card-a","result":"退回","blocks":["折叠方向缺箭头"]}
+- TEAM {"id":"bridge","eid":"demo-4","event":"等起","at":"2001-01-01T10:05:00+08:00","src":"虚构练习钟","ref":"notes.md#L6","pair":"fold","who":"验方乙","wait_for":"写","free":true}
+- TEAM {"id":"bridge","eid":"demo-5","event":"等止","at":"2001-01-01T10:08:00+08:00","src":"虚构练习钟","ref":"notes.md#L7","pair":"fold","why":"收到箭头示意图"}
+- TEAM {"id":"paper","eid":"demo-6","event":"发前核","at":"2001-01-01T10:12:00+08:00","src":"虚构练习钟","ref":"notes.md#L8","v":"note-a","reviewer":"挑错方丙","original":true}
+- TEAM {"id":"paper","eid":"demo-7","event":"首报","at":"2001-01-01T10:15:00+08:00","src":"虚构练习钟","ref":"notes.md#L9","v":"note-a","kind":"普通重要","participants":["协调人"],"check":"demo-6","mark":"不适用"}
+- TEAM {"id":"paper","eid":"demo-8","event":"说重","at":"2001-01-01T10:18:00+08:00","src":"虚构练习钟","ref":"notes.md#L10","why":"只试过薄纸，写成各种纸都适用"}
+- TEAM {"id":"paper","eid":"demo-9","event":"回告","at":"2001-01-01T10:23:00+08:00","src":"虚构练习钟","ref":"notes.md#L11","corrected":true}
